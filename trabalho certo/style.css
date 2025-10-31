@@ -1,0 +1,277 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #2c3e50, #34495e);
+  color: #cbd5e1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Container principal lado a lado */
+.container {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  width: 90%;
+  max-width: 1000px;
+  background-color: #1e293b;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Parte esquerda */
+.info {
+  flex: 1;
+  padding: 60px 50px;
+  background-color: #273549;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.logo img {
+  width: 120px;
+  filter: drop-shadow(0 0 6px rgba(0, 0, 0, 0.3));
+}
+
+.info h1 {
+  font-size: 36px;
+  text-align: center;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.info p {
+  text-align: center;
+  color: #94a3b8;
+  margin-bottom: 28px;
+}
+
+.info ul {
+  list-style: none;
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.info ul li {
+  margin-bottom: 20px;
+}
+
+.info ul strong {
+  color: white;
+  display: block;
+  margin-bottom: 4px;
+}
+
+/* Parte direita */
+.form-section {
+  flex: 1;
+  background-color: #0f172a;
+  padding: 60px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+.step-indicator {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.step {
+  background-color: #1e293b;
+  color: #64748b;
+  font-weight: 700;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 28px;
+}
+
+.step.current {
+  background-color: #2563eb;
+  color: white;
+}
+
+h2 {
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+form > p {
+  text-align: center;
+  font-size: 13px;
+  color: #94a3b8;
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: 12px;
+  margin-bottom: 6px;
+  display: block;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"] {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  color: white;
+  padding: 10px 12px;
+  font-size: 14px;
+  width: 100%;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.checkbox-label {
+  margin-top: 14px;
+  font-size: 13px;
+  color: #94a3b8;
+  display: flex;
+  align-items: flex-start;
+}
+
+.checkbox-label input[type="checkbox"] {
+  margin-right: 8px;
+  accent-color: #2563eb;
+}
+
+.checkbox-label a {
+  color: #2563eb;
+  text-decoration: none;
+  margin-left: 3px;
+}
+
+.checkbox-label a:hover {
+  text-decoration: underline;
+}
+
+.btn-primary {
+  margin-top: 28px;
+  background-color: #2563eb;
+  border: none;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 700;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #1e40af;
+}
+
+.divider {
+  margin: 28px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #334155;
+  margin: 0 10px;
+}
+
+.btn-outline {
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  width: 100%;
+  border: 1px solid #334155;
+  background: transparent;
+  color: #cbd5e1;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.google-btn::before,
+.apple-btn::before {
+  content: "";
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.google-btn::before {
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg');
+}
+
+.apple-btn::before {
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg');
+}
+
+.login-link {
+  margin-top: 24px;
+  font-size: 14px;
+  text-align: center;
+  color: #64748b;
+}
+
+.login-link a {
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .info, .form-section {
+    padding: 40px 30px;
+  }
+}
